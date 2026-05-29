@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import NotFoundPage from './pages/NotFoundPage'
 import Home from './pages/Home'
 import QuotePage from './pages/QuotePage'
+import BmiPage from './pages/BmiPage'
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
       <Route path='/' element={<Layout />}>
         <Route index element={<Home />} />
         <Route path='quote' element={<QuotePage />} />
+        <Route path='bmi' element={<BmiPage />}/>
         <Route path='*' element={<NotFoundPage />} />
       </Route>
     </Routes>
