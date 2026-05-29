@@ -6,7 +6,7 @@ export default function NotFoundPage() {
   return (
     <div className="bg-white rounded-2xl p-8 text-center">
       <h2 className="text-3xl font-bold mb-4">404</h2>
-      <p className="mb-6">page not founded.</p>
+      <p className="mb-6 text-gray-600">page not founded.</p>
 
       <button
         onClick={() => navigate("/")}
